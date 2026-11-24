@@ -1,0 +1,1 @@
+GStreamer 0.10 keeps its plugin registry here, so it is not rebuilt on every boot.
