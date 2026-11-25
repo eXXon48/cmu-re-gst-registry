@@ -22,7 +22,7 @@
     {
       "live": "/etc/profile",
       "payload": "payload/profile.diff",
-      "mode": "0755",
+      "mode": "0775",
       "owner": "1000:1000",
       "type": "modify",
       "apply": "3way",
